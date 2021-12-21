@@ -1,5 +1,19 @@
 # Gallery
 
+## GIFs
+
+### Simple Event Management
+![Simple Event Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/simple_event_mgmt.gif)
+
+### ACC Agents
+![ACC Agents](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/acc_agents.gif)
+
+### Application Services
+![Application Services](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/application_services.gif)
+
+### Kubernetes
+![Kubernetes](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/kubernetes.gif)
+
 ## Dashboards
 
 ### Landing Page
