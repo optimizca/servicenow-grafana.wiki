@@ -5,6 +5,9 @@
 ### Simple Event Management
 ![Simple Event Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/simple_event_mgmt.gif)
 
+### UI Actions
+![UI Actions](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/ui_actions.gif)
+
 ### ACC Agents
 ![ACC Agents](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/acc_agents.gif)
 
