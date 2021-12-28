@@ -14,6 +14,12 @@
 ### Application Services
 ![Application Services](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/application_services.gif)
 
+#### Application Services TLS Certificate Panels
+![Application Services TLS Cert Panels](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/application_service_details_tls_row.png)
+
+### Certificate Management
+![Certificate Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/certificate_management.gif)
+
 ### Kubernetes
 ![Kubernetes](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/kubernetes.gif)
 
