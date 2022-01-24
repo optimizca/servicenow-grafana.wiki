@@ -3,7 +3,7 @@
 ## GIFs
 
 ### Simple Event Management
-![Simple Event Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/simple_event_mgmt.gif)
+![Simple Event Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/simple_event_management.gif)
 
 ### UI Actions
 ![UI Actions](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/ui_actions.gif)
@@ -14,8 +14,11 @@
 ### Application Services
 ![Application Services](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/application_services.gif)
 
-### Application Services TLS Certificate Panels
-![Application Services TLS Cert Panels](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/application_services_certificate_panels.gif)
+### CNO
+![CNO](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/cno.gif)
+
+### Observability
+![Observability](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/observability.gif)
 
 ### Certificate Management
 ![Certificate Management](https://github.com/optimizca/servicenow-grafana/raw/main/readme_images/gallery/gifs/certificate_management.gif)
